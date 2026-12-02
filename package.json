@@ -1,0 +1,13 @@
+{
+  "name": "readme-rapido",
+  "version": "0.1.0",
+  "description": "Genera un README base en español a partir de tu carpeta y tu package.json. Sin dependencias.",
+  "type": "module",
+  "bin": { "readme-rapido": "bin/readme-rapido.js" },
+  "files": ["bin", "src"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/M4k0y/readme-rapido.git" },
+  "license": "MIT",
+  "keywords": ["readme", "markdown", "generator", "cli", "español"]
+}
